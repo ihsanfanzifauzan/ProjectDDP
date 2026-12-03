@@ -1,0 +1,62 @@
+
+/* Background utama */
+.stApp {
+    background-color: #f0f7f8;
+    font-family: Arial, sans-serif;
+}
+
+/* Judul */
+h1, h2, h3 {
+    color: #087f8c;
+    font-weight: bold;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #087f8c;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white;
+}
+
+/* Tombol */
+.stButton > button {
+    background-color: #0891a1;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.stButton > button:hover {
+    background-color: #066b78;
+    color: white;
+}
+
+/* Input */
+.stTextInput input,
+.stSelectbox div[data-baseweb="select"],
+.stNumberInput input {
+    border-radius: 8px;
+}
+
+/* Kotak informasi */
+div[data-testid="stMetric"] {
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Tabel */
+.stDataFrame {
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* Garis pemisah */
+hr {
+    border-color: #b2dfe3;
+}

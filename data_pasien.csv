@@ -1,0 +1,8 @@
+kode,nama,poli,tanggal,jam,status
+U-003,Rudi Hartono,Poli Umum,2026-12-07,10:00,menunggu
+A-001,Dewi Lestari,Poli Anak,2026-12-08,09:00,menunggu
+A-002,Andi Pratama,Poli Anak,2026-12-08,10:00,menunggu
+G-001,Rina Wulandari,Poli Gigi,2026-12-09,10:00,menunggu
+G-002,Agus Setiawan,Poli Gigi,2026-12-09,11:00,menunggu
+U-001,Budi Santoso,Poli Umum,2026-12-07,08:00,dipanggil
+U-002,Siti Aminah,Poli Umum,2026-12-07,09:00,dipanggil
